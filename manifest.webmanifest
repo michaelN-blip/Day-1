@@ -1,0 +1,15 @@
+{
+  "name": "REDLINE Training",
+  "short_name": "REDLINE",
+  "description": "Trainingspläne für Ironman, Marathon, Schnelligkeit, Explosivität und Ausdauer – mit Garmin-Anbindung.",
+  "lang": "de",
+  "start_url": "./#heute",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0607",
+  "theme_color": "#0b0607",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
