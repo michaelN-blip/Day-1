@@ -5,10 +5,13 @@ Eine einzige Web-App (HTML/CSS/JS, keine Abhängigkeiten), installierbar als PWA
 
 ## Funktionen
 
+- **Athlet 4 Wochen**: fester 4-Wochen-Plan für Fortgeschrittene mit Hanteln (bis 24 kg), Laufband und Reformer –
+  Beine & Sprungkraft, Sprints + Core, Reformer-Mobility + Lauf, Oberkörper-Power, Tempolauf, langer Lauf,
+  Woche 4 mit Leistungstest (Vorher/Nachher-Vergleich im Plan).
 - **Programme**: Ironman, Marathon, Schnelligkeit, Explosivität, Ausdauer und Red Room HIIT (Laufband + Floor).
 - **Plan-Generator**: Ziel, Niveau, Trainingstage pro Woche und Wettkampfdatum → periodisierter Plan
   (Grundlage, Aufbau, Spitze, Tapering) mit Entlastungswoche alle 4 Wochen und Wettkampftag.
-- **Übungsbibliothek**: 32 Übungen mit animierten Strichfiguren, Ausführung, Muskeln, Dosierung und Coaching-Tipp.
+- **Übungsbibliothek**: 55 Übungen (inkl. Reformer) mit animierten Strichfiguren, Ausführung, Muskeln, Dosierung und Coaching-Tipp.
 - **Workout-Player**: Vollbild-Timer mit Intervallen, Runden, Zielzonen, Signaltönen; das rote Licht wird mit der Zone intensiver.
 - **Zonen**: Puls (Karvonen), Lauf-Pace, Rad-Watt (FTP) und Schwimm-Pace (CSS) aus deinem Profil.
 - **Tracking**: Wochenvolumen nach Sportart, 7/28-Tage-Statistik, Aktivitätenliste, manuelle Einträge.
